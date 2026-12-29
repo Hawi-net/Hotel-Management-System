@@ -1,0 +1,2 @@
+ReservationID,CustomerID,RoomID,CheckInDate,CheckOutDate,Status
+"RES-809aa485","CUST-a46b18ce","ROOM-58e4fe21","2027-01-10","2027-01-13","Confirmed"
